@@ -19,9 +19,9 @@ Desenvolvimento de software com foco de estudos em **cibersegurança** e **segur
 
 ## Projetos
 
-- [IBCT-Eventos_Release](https://github.com/Jhefferson15/IBCT-Eventos_Release)
-- [educacao-inclusiva](https://github.com/Jhefferson15/educacao-inclusiva)
-- [psicoscopio_game](https://github.com/Jhefferson15/psicoscopio_game)
-- [IBCT_site](https://github.com/Jhefferson15/IBCT_site)
-- [LifeOS](https://github.com/Jhefferson15/LifeOS)
-- [LOGOS](https://github.com/Jhefferson15/LOGOS)
+- [logos](https://github.com/Jhefferson15/logos) — jogo de filosofia com backend Node.js, frontend web e aplicativo Flutter
+- [psicoscopio-game](https://github.com/Jhefferson15/psicoscopio-game) — jogo de tabuleiro digital em React e Vite com Firebase
+- [ibct-site](https://github.com/Jhefferson15/ibct-site) — portal web em HTML, CSS e JavaScript com Firebase
+- [ibct-eventos-release](https://github.com/Jhefferson15/ibct-eventos-release) — distribuição pública do aplicativo IBCT Eventos
+- [educacao-inclusiva](https://github.com/Jhefferson15/educacao-inclusiva) — curta interativo para navegador sobre educação inclusiva
+- [lifeos](https://github.com/Jhefferson15/lifeos) — projeto em fase inicial de estruturação
