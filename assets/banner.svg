@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Jhefferson15">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#05070a"/>
+      <stop offset="0.62" stop-color="#070b12"/>
+      <stop offset="1" stop-color="#0a1626"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+
+  <!-- Linha de base discreta -->
+  <line x1="72" y1="248" x2="1208" y2="248" stroke="#1e3a5f" stroke-width="1" opacity="0.55"/>
+
+  <!-- Login -->
+  <text x="72" y="150" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="-1" fill="#f4f7fb">Jhefferson15</text>
+  <text x="74" y="192" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="3.2" fill="#7dd3fc">CIBERSEGURANÇA · SOFTWARE</text>
+
+  <!-- Escudo geométrico minimalista -->
+  <g fill="none" stroke="url(#line)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 1046 58 L 1148 92 L 1148 160 C 1148 214 1108 248 1046 268 C 984 248 944 214 944 160 L 944 92 Z" opacity="0.95"/>
+    <path d="M 1046 58 L 1046 268" opacity="0.38"/>
+    <path d="M 944 92 L 1046 126 L 1148 92" opacity="0.38"/>
+    <path d="M 1006 164 L 1036 194 L 1092 132" stroke-width="2.4"/>
+  </g>
+  <circle cx="1046" cy="58" r="3" fill="#38bdf8"/>
+  <circle cx="944" cy="92" r="2.4" fill="#38bdf8" opacity="0.8"/>
+  <circle cx="1148" cy="92" r="2.4" fill="#38bdf8" opacity="0.8"/>
+</svg>
